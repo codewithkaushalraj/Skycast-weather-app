@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Weather App</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>My Weather App</h1>
+      <p>Check the weather for your day</p>
+    </header>
+
+    <section class="search-section">
+      <h2>Search for a city</h2>
+      <form class="search-form" id="search-form">
+        <label for="city-input">City name</label>
+        <input id="city-input" name="city" type="text" placeholder="Enter a city name">
+        <button type="submit">Search</button>
+      </form>
+    </section>
+
+    <section class="current-weather">
+      <h2>Current Weather</h2>
+      <h3 class="city-name">Agra, India</h3>
+      <p class="weather-icon">☀️</p>
+      <p class="temperature">27°C</p>
+      <p class="weather-condition">Mostly sunny</p>
+
+      <div class="weather-details">
+        <p>💨 Wind: <strong>12 km/h</strong></p>
+        <p>💧 Humidity: <strong>48%</strong></p>
+      </div>
+    </section>
+
+    <section class="forecast-section">
+      <h2>7-Day Forecast</h2>
+      <div class="forecast-list">
+        <article class="forecast-card">
+          <h3>Monday</h3><p class="forecast-icon">☀️</p>
+          <p>Sunny</p><p>29° / 18°</p>
+        </article>
+        <article class="forecast-card">
+          <h3>Tuesday</h3><p class="forecast-icon">🌤️</p>
+          <p>Partly cloudy</p><p>28° / 17°</p>
+        </article>
+        <article class="forecast-card">
+          <h3>Wednesday</h3><p class="forecast-icon">☁️</p>
+          <p>Cloudy</p><p>25° / 16°</p>
+        </article>
+        <article class="forecast-card">
+          <h3>Thursday</h3><p class="forecast-icon">🌧️</p>
+          <p>Rainy</p><p>23° / 15°</p>
+        </article>
+        <article class="forecast-card">
+          <h3>Friday</h3><p class="forecast-icon">⛅</p>
+          <p>Partly cloudy</p><p>26° / 16°</p>
+        </article>
+        <article class="forecast-card">
+          <h3>Saturday</h3><p class="forecast-icon">☀️</p>
+          <p>Sunny</p><p>30° / 18°</p>
+        </article>
+        <article class="forecast-card">
+          <h3>Sunday</h3><p class="forecast-icon">🌤️</p>
+          <p>Clear</p><p>29° / 17°</p>
+        </article>
+      </div>
+      <p class="note">This is sample weather data, not a live forecast.</p>
+    </section>
+
+    <footer class="footer">
+      <p>My Weather App | Made for learning</p>
+    </footer>
+  </main>
+</body>
+</html>

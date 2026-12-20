@@ -1,0 +1,170 @@
+/* 1. Basic page styles */
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background-color: #f2f7fa;
+  color: #263746;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* 2. Page heading */
+.header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.header h1 {
+  margin-bottom: 8px;
+  color: #245b7a;
+}
+
+.header p {
+  color: #687987;
+}
+
+/* 3. Search form */
+.search-section {
+  margin-bottom: 25px;
+}
+
+.search-form {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.search-form label {
+  font-weight: bold;
+}
+
+.search-form input {
+  flex: 1;
+  min-width: 180px;
+  padding: 12px;
+  border: 1px solid #cbd8df;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.search-form button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  background-color: #347da5;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.search-form button:hover {
+  background-color: #245b7a;
+}
+
+/* 4. Current weather card */
+.current-weather {
+  padding: 25px;
+  text-align: center;
+  background-color: #dceefa;
+  border-radius: 12px;
+  margin-bottom: 30px;
+}
+
+.current-weather h2 {
+  margin-top: 0;
+}
+
+.city-name {
+  margin-bottom: 5px;
+}
+
+.weather-icon {
+  margin: 10px 0;
+  font-size: 55px;
+}
+
+.temperature {
+  margin: 5px 0;
+  font-size: 42px;
+  font-weight: bold;
+}
+
+.weather-condition {
+  color: #526b7b;
+}
+
+.weather-details {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+/* 5. Seven-day forecast cards */
+.forecast-section h2 {
+  margin-bottom: 15px;
+}
+
+.forecast-list {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+}
+
+.forecast-card {
+  flex: 1;
+  min-width: 110px;
+  padding: 15px 10px;
+  text-align: center;
+  background-color: white;
+  border: 1px solid #dce5ea;
+  border-radius: 10px;
+}
+
+.forecast-card h3 {
+  margin-top: 0;
+  font-size: 15px;
+}
+
+.forecast-icon {
+  font-size: 30px;
+  margin: 10px 0;
+}
+
+.note {
+  color: #687987;
+  font-size: 13px;
+  margin-top: 12px;
+}
+
+/* 6. Footer */
+.footer {
+  margin-top: 30px;
+  padding: 15px;
+  text-align: center;
+  color: #687987;
+  border-top: 1px solid #dce5ea;
+}
+
+/* 7. Small screen styles */
+@media (max-width: 600px) {
+  body {
+    padding: 15px;
+  }
+
+  .weather-details {
+    gap: 10px;
+    flex-direction: column;
+  }
+
+  .forecast-card {
+    flex: 0 0 115px;
+  }
+}
